@@ -31,7 +31,7 @@ resolve from release branch
 ```yaml
 - name: Resolve API image
   id: api-image
-  uses: fizz/resolve-container-image@62436215476cf2b61c2c7c27493a1262793427aa # v1.0.1
+  uses: fizz/resolve-container-image@2f0f880e7c44276d2b7d6f9fc1f36d3ca68324cb # v1.0.2
   env:
     GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   with:
